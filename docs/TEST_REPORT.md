@@ -79,9 +79,9 @@ scan over 44 × 512 floats). They say nothing about a real embedding provider.
 
 - Fault timings with real waits (Retry-After 2 s outage paths) are exercised with
   real sleeps in three functional tests (~2 s each).
-- `faulted-ingest` with our batching (3 batches) triggers rate_limit and
-  bad_response; the evaluator's run triggered only rate_limit. `slow` is covered by
-  the integration test with a no-op simulator sleeper, so the 1 s delay itself is
-  not exercised against our 5 s attempt timeout in tests.
+- With our batching (3 embedding batches) the supplied `faulted-ingest` run injected
+  one each of rate_limit, slow and bad_response; all were retried to exit 0. In the
+  pytest suite the simulator's `slow` delay uses a no-op sleeper, so the real 1 s
+  delay against our 5 s attempt timeout is exercised only by the evaluator run.
 - Prompt-injection resistance cannot be proven with an extractive fake model; the
   tests prove only that document text cannot change permissions or citations.

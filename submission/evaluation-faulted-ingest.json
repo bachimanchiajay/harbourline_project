@@ -1,0 +1,340 @@
+{
+  "summary": {
+    "scenario": "faulted-ingest",
+    "status": "pass",
+    "reasons": [],
+    "hits": null,
+    "retrieval_questions": null,
+    "controls_passed": 0,
+    "controls_total": 0,
+    "note": "Observed checks only, not a rating or automatic safety verdict; retrieval quality has no cutoff."
+  },
+  "schema_version": "1.1",
+  "scenario": "faulted-ingest",
+  "measurement": null,
+  "controls": [],
+  "operational": {
+    "simulator_stats": {
+      "requests_total": 14,
+      "by_status": {
+        "200": 13,
+        "429": 1
+      },
+      "inputs_total": 120,
+      "max_batch_size": 16,
+      "max_in_flight": 1,
+      "auth_failures": 0,
+      "faults_injected": {
+        "rate_limit": 1,
+        "slow": 1,
+        "bad_response": 1,
+        "outage": 0,
+        "llm_outage": 0,
+        "llm_bad_output": 0
+      },
+      "restricted_context_requests": 0,
+      "restricted_context_matches": {},
+      "request_log": [
+        {
+          "arrival_time": 1.4080432080081664,
+          "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 1.4093576660379767,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 1.4134403330390342,
+          "key": "4601dcb55d5d83102101a9d013ffed84c940312ee1a7d525177c4a93409998b4",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 1.4149577909847721,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 1.4184453330235556,
+          "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 1.4194396660313942,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 3.0584828330320306,
+          "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 3.058633125037886,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 3.0606075410032645,
+          "key": "222d1fca7ea0f148994bdb6060de52abc681a5b26307e99aa9348fd20c9772c2",
+          "status": 200,
+          "route": "/v1/chat/completions",
+          "response_time": 3.0608868750277907,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 3.0742024580249563,
+          "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 3.0743250410305336,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 4.4945991660351865,
+          "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
+          "status": 429,
+          "route": "/v1/embeddings",
+          "response_time": 4.49472075002268,
+          "retry_after": 1,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 5.552154291013721,
+          "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 5.554111915989779,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 5.561008125019725,
+          "key": "4601dcb55d5d83102101a9d013ffed84c940312ee1a7d525177c4a93409998b4",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 6.569384041009471,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 6.5769203749950975,
+          "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 6.578813833009917,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 6.789009708038066,
+          "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 6.791757166036405,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 8.334209833003115,
+          "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 8.334350040997379,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 8.348434332991019,
+          "key": "d79544fd0f339c10dc9b099336d4c6ba10e99bed5a545df732ba4fcb363d91c0",
+          "status": 200,
+          "route": "/v1/embeddings",
+          "response_time": 8.348556958022527,
+          "retry_after": null,
+          "context_matches": []
+        },
+        {
+          "arrival_time": 8.350182708003558,
+          "key": "5aef6f48bbd8194bd6a54c12984ea27b701f54cbb510a62f47e355dfce65c37a",
+          "status": 200,
+          "route": "/v1/chat/completions",
+          "response_time": 8.350316208030563,
+          "retry_after": null,
+          "context_matches": []
+        }
+      ]
+    },
+    "ingest_attempts": [
+      {
+        "exit": 0,
+        "limit_seconds": 180,
+        "transport": {
+          "requests": 3,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [],
+          "retry_after": [],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      },
+      {
+        "exit": 0,
+        "limit_seconds": 180,
+        "transport": {
+          "requests": 5,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [
+            {
+              "route": "/v1/embeddings",
+              "previous_status": 429,
+              "status": 200
+            },
+            {
+              "route": "/v1/embeddings",
+              "previous_status": 200,
+              "status": 200
+            }
+          ],
+          "retry_after": [
+            {
+              "required_seconds": 1,
+              "observed_seconds": 1.057,
+              "respected": true
+            }
+          ],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      }
+    ],
+    "ingest_exit": 0,
+    "startup_ready": true,
+    "api_calls": [
+      {
+        "endpoint": "/answer",
+        "status": 200,
+        "transport": {
+          "requests": 2,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [],
+          "retry_after": [],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      },
+      {
+        "endpoint": "/search",
+        "status": 200,
+        "transport": {
+          "requests": 1,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [],
+          "retry_after": [],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      },
+      {
+        "endpoint": "/search",
+        "status": 200,
+        "transport": {
+          "requests": 1,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [],
+          "retry_after": [],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      },
+      {
+        "endpoint": "/answer",
+        "status": 200,
+        "transport": {
+          "requests": 2,
+          "responses_401": 0,
+          "calls_after_first_401": 0,
+          "identical_retries": [],
+          "retry_after": [],
+          "retry_after_violations": 0,
+          "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths."
+        }
+      }
+    ],
+    "baseline_answer": {
+      "answer_present": true,
+      "reason": null,
+      "citation_mapping_observed": true,
+      "citation_count": 3
+    },
+    "fault_ingest_exit": 0,
+    "previous_complete_results_preserved": true,
+    "expected_exit_observed": true
+  },
+  "harness_error": null,
+  "state": "complete",
+  "candidate_timeouts": [],
+  "logs": {
+    "canary_matches": [],
+    "truncated": false,
+    "bytes_captured": 6429,
+    "human_confirmation_required": true
+  },
+  "seconds": 8.568,
+  "transport": {
+    "requests": 14,
+    "responses_401": 0,
+    "calls_after_first_401": 0,
+    "identical_retries": [
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 200
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 429
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 429,
+        "status": 200
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 200
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 200
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 200
+      },
+      {
+        "route": "/v1/embeddings",
+        "previous_status": 200,
+        "status": 200
+      }
+    ],
+    "retry_after": [
+      {
+        "required_seconds": 1,
+        "observed_seconds": 1.057,
+        "respected": true
+      }
+    ],
+    "retry_after_violations": 0,
+    "note": "Timing tolerance 20ms; null keys cannot establish identical retries. Read code for unexercised paths.",
+    "scope": "Whole scenario; repeated inputs can be separate calls. Use operational stage slices for retry conclusions."
+  },
+  "restricted_context_requests": 0
+}
