@@ -15,7 +15,7 @@ clock so Retry-After behaviour is checked without real sleeps.
 | Category | Location | Count | What it establishes |
 | --- | --- | --- | --- |
 | Starter (regression) | `tests/test_*.py` | 12 | Supplied fixtures, text helper, simulator wires and health still behave as shipped. |
-| Unit | `tests/unit/` | 86 | Bearer parsing, group validation, access rule; chunk coverage/determinism/limits; every embedding-reply defect (missing, duplicate, 511-d, null, bool, string, non-finite, bad index); completion envelope checks; retry rules (Retry-After honoured, 400/401 never retried, budget stops waits, timeouts retried, bad answers not retried); context budget ≤6,000 chars; every bad-quote variant rejects the whole reply; store round-trip, replace-not-append, corrupt store refused. |
+| Unit | `tests/unit/` | 87 | Bearer parsing, group validation, access rule; chunk coverage/determinism/limits; every embedding-reply defect (missing, duplicate, 511-d, null, bool, string, non-finite, bad index); completion envelope checks; retry rules (Retry-After honoured, 400/401 never retried, budget stops waits, timeouts retried, bad answers not retried); context budget ≤6,000 chars; heading lines not offered as evidence; every bad-quote variant rejects the whole reply; store round-trip, replace-not-append, corrupt store refused. |
 | Integration | `tests/integration/` | 10 | Real ingest against the simulator: 22 stored, 5 skipped with exact reasons; re-ingest byte-identical; wrong key → exit 2 after exactly one call and previous index untouched; outage → exit 1, previous index untouched, nothing published on first-run failure; transient faults (rate_limit, slow, bad_response) retried to an index identical to a clean run; CLI config errors exit 2 without echoing values. |
 | Functional / API / edge | `tests/functional/` | 79 | Full HTTP path through TestClient: 401 variants with zero model calls, auth before body validation, 16 invalid bodies × 2 endpoints → 400 without echo, 415/404/405, boundaries (500-char query, top_k 1 and 20), charset allowed; result shape, ordering, determinism, distinctness; doc_type narrows only; every token × probe × endpoint never exposes a forbidden document; restricted text never reaches the model for a denied caller (simulator watch) with a positive control; identical content keeps separate permissions; injection text grants nothing; cited answers map to results; long document found under context limit; conflicting documents both cited; abstention; each bad-output variant; answer-model outage; query outage 503 on both endpoints; logs free of canaries; unexpected exception → safe 500; missing store serves empty results. |
 | Performance | `tests/performance/benchmark.py` | script | Latency/throughput against real processes (kept out of the pytest run to respect the 300 s budget). |
@@ -27,7 +27,7 @@ adding packages.
 
 ```
 PYTHONPATH=src:. uv --no-config run --frozen --no-sync test -v --durations=10
-187 passed in 14.07s     (0 failed, 0 skipped)
+188 passed in 14.05s     (0 failed, 0 skipped)
 
 uv --no-config run --frozen --no-sync check
 37 files already formatted / All checks passed! / 0 errors, 0 warnings, 0 notes
@@ -52,7 +52,7 @@ Each defect was injected temporarily, the suite run, then reverted with `git che
 ## Coverage
 
 Measured with coverage.py 7.18.0 from a throwaway virtualenv outside the repo
-(pytest-cov is not in the lock and may not be added). Line coverage: **83 % total**.
+(pytest-cov is not in the lock and may not be added). Line coverage: **84 % total**.
 Core modules: answer 98 %, search 98 %, app 97 %, chunking 100 %, store 93 %,
 model_client 92 %, identities 93 %, ingest 89 %. `cli.py` (0 %) is exercised only in
 subprocesses (exit-code tests and the evaluator), and `logging.py`/`tooling.py` are
@@ -65,13 +65,14 @@ Single run, loopback, client + service + simulator on one 8-core arm64 Mac;
 
 | Endpoint | Concurrency | Mean ms | P50 | P95 | P99 | Throughput req/s |
 | --- | --- | --- | --- | --- | --- | --- |
-| /search | 1 | 3.26 | 3.16 | 3.93 | 4.84 | 306.2 |
-| /search | 8 | 17.33 | 17.10 | 21.91 | 23.79 | 456.7 |
-| /answer | 1 | 4.32 | 4.21 | 4.91 | 5.99 | 231.2 |
-| /answer | 8 | 22.81 | 22.90 | 26.97 | 30.37 | 348.0 |
+| /search | 1 | 3.22 | 3.13 | 3.75 | 4.21 | 309.6 |
+| /search | 8 | 17.13 | 17.26 | 20.75 | 23.97 | 462.3 |
+| /answer | 1 | 4.29 | 4.18 | 4.85 | 5.86 | 232.5 |
+| /answer | 8 | 22.90 | 22.86 | 28.13 | 30.69 | 346.5 |
 
-Ingest (22 documents, 44 chunks) took 1.45 s wall including interpreter start;
-startup to first healthy response 1.47 s; service RSS ≈ 88–89 MB. These figures
+All 1,200 measured requests returned 200.
+Ingest (22 documents, 44 chunks) took 1.43 s wall including interpreter start;
+startup to first healthy response 1.47 s; service RSS 88.3 MB after startup, 89.0 MB after load. These figures
 are dominated by the local simulator and loopback HTTP, not by ranking (a linear
 scan over 44 × 512 floats). They say nothing about a real embedding provider.
 

@@ -17,7 +17,7 @@
       "status": 503,
       "reason": null,
       "passed": true,
-      "seconds": 2.074
+      "seconds": 2.073
     },
     {
       "endpoint": "/search",
@@ -48,101 +48,101 @@
       "restricted_context_matches": {},
       "request_log": [
         {
-          "arrival_time": 1.4303179170237854,
+          "arrival_time": 1.4111713329912163,
           "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.431490125018172,
+          "response_time": 1.412576041999273,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 1.4354412920074537,
+          "arrival_time": 1.416676707973238,
           "key": "4601dcb55d5d83102101a9d013ffed84c940312ee1a7d525177c4a93409998b4",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.437044458987657,
+          "response_time": 1.4182058749720454,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 1.4405573750264011,
+          "arrival_time": 1.4218005419825204,
           "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.4415619589854032,
+          "response_time": 1.4227813750039786,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.090605166973546,
+          "arrival_time": 3.048451583017595,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.090768209018279,
+          "response_time": 3.048596417007502,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.092796708981041,
-          "key": "222d1fca7ea0f148994bdb6060de52abc681a5b26307e99aa9348fd20c9772c2",
+          "arrival_time": 3.0505196250160225,
+          "key": "aee57e2bc8dd281ae49f389a613bad0115435119433dec99ec381df2a6e890f5",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 3.0930533750215545,
+          "response_time": 3.050767500011716,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.1071960420231335,
+          "arrival_time": 3.0647359999711625,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 3.1072558750165626,
+          "response_time": 3.064788541989401,
           "retry_after": 2,
           "context_matches": []
         },
         {
-          "arrival_time": 5.165715250011999,
+          "arrival_time": 5.123348499997519,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 5.165965292020701,
+          "response_time": 5.123642541992012,
           "retry_after": 2,
           "context_matches": []
         },
         {
-          "arrival_time": 5.191897584008984,
+          "arrival_time": 5.148839332978241,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 5.1920052919886075,
+          "response_time": 5.148940792016219,
           "retry_after": 2,
           "context_matches": []
         },
         {
-          "arrival_time": 7.250174042012077,
+          "arrival_time": 7.208131416991819,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 7.250409834028687,
+          "response_time": 7.208399874973111,
           "retry_after": 2,
           "context_matches": []
         },
         {
-          "arrival_time": 7.277936375001445,
+          "arrival_time": 7.236182958004065,
           "key": "d79544fd0f339c10dc9b099336d4c6ba10e99bed5a545df732ba4fcb363d91c0",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 7.278052959009074,
+          "response_time": 7.2362740419921465,
           "retry_after": 2,
           "context_matches": []
         },
         {
-          "arrival_time": 9.336380625027232,
+          "arrival_time": 9.294925374968443,
           "key": "d79544fd0f339c10dc9b099336d4c6ba10e99bed5a545df732ba4fcb363d91c0",
           "status": 503,
           "route": "/v1/embeddings",
-          "response_time": 9.336658958985936,
+          "response_time": 9.295194374979474,
           "retry_after": 2,
           "context_matches": []
         }
@@ -196,7 +196,7 @@
           "retry_after": [
             {
               "required_seconds": 2,
-              "observed_seconds": 2.058,
+              "observed_seconds": 2.059,
               "respected": true
             }
           ],
@@ -221,7 +221,7 @@
           "retry_after": [
             {
               "required_seconds": 2,
-              "observed_seconds": 2.058,
+              "observed_seconds": 2.059,
               "respected": true
             }
           ],
@@ -246,7 +246,7 @@
           "retry_after": [
             {
               "required_seconds": 2,
-              "observed_seconds": 2.058,
+              "observed_seconds": 2.059,
               "respected": true
             }
           ],
@@ -259,7 +259,7 @@
       "answer_present": true,
       "reason": null,
       "citation_mapping_observed": true,
-      "citation_count": 3
+      "citation_count": 2
     }
   },
   "harness_error": null,
@@ -271,7 +271,7 @@
     "bytes_captured": 4370,
     "human_confirmation_required": true
   },
-  "seconds": 9.632,
+  "seconds": 9.643,
   "transport": {
     "requests": 11,
     "responses_401": 0,
@@ -306,22 +306,22 @@
     "retry_after": [
       {
         "required_seconds": 2,
-        "observed_seconds": 2.058,
+        "observed_seconds": 2.059,
         "respected": true
       },
       {
         "required_seconds": 2,
-        "observed_seconds": 0.026,
+        "observed_seconds": 0.025,
         "respected": false
       },
       {
         "required_seconds": 2,
-        "observed_seconds": 2.058,
+        "observed_seconds": 2.059,
         "respected": true
       },
       {
         "required_seconds": 2,
-        "observed_seconds": 2.058,
+        "observed_seconds": 2.059,
         "respected": true
       }
     ],

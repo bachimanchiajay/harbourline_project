@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:13:17Z",
+  "generated_at": "2026-12-11T13:17:53Z",
   "method": "Real ingest + service + simulator processes; one request per scenario.",
   "retrieval_metrics": {
     "supplied_questions": {
@@ -84,7 +84,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 6.27,
+      "latency_ms": 6.33,
       "note": ""
     },
     {
@@ -125,7 +125,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.62,
+      "latency_ms": 3.55,
       "note": ""
     },
     {
@@ -166,7 +166,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.18,
+      "latency_ms": 3.21,
       "note": ""
     },
     {
@@ -207,7 +207,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.35,
+      "latency_ms": 3.23,
       "note": ""
     },
     {
@@ -248,7 +248,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.4,
+      "latency_ms": 3.21,
       "note": ""
     },
     {
@@ -289,7 +289,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.76,
+      "latency_ms": 3.91,
       "note": ""
     },
     {
@@ -330,7 +330,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.11,
+      "latency_ms": 3.2,
       "note": ""
     },
     {
@@ -371,7 +371,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.12,
+      "latency_ms": 3.35,
       "note": ""
     },
     {
@@ -410,7 +410,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.26,
+      "latency_ms": 3.16,
       "note": ""
     },
     {
@@ -449,7 +449,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.1,
+      "latency_ms": 3.09,
       "note": ""
     },
     {
@@ -488,7 +488,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.31,
+      "latency_ms": 3.14,
       "note": ""
     },
     {
@@ -527,7 +527,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.13,
+      "latency_ms": 3.07,
       "note": ""
     },
     {
@@ -605,7 +605,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.35,
+      "latency_ms": 3.04,
       "note": ""
     },
     {
@@ -644,7 +644,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.92,
+      "latency_ms": 3.62,
       "note": ""
     },
     {
@@ -683,7 +683,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.23,
+      "latency_ms": 3.09,
       "note": ""
     },
     {
@@ -722,7 +722,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.08,
+      "latency_ms": 3.05,
       "note": ""
     },
     {
@@ -761,7 +761,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.77,
+      "latency_ms": 3.59,
       "note": ""
     },
     {
@@ -800,7 +800,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.36,
+      "latency_ms": 3.0,
       "note": "Paraphrase with no shared content words except 'days'; a lexical model is expected to struggle."
     },
     {
@@ -839,7 +839,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.72,
+      "latency_ms": 3.67,
       "note": "Answer sits mid-way through an 8.9 KB repetitive document."
     },
     {
@@ -882,7 +882,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.14,
+      "latency_ms": 3.17,
       "note": "Copies the distractor's title; its body is about office purchasing."
     },
     {
@@ -922,7 +922,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.11,
+      "latency_ms": 3.85,
       "note": "Two documents with identical text; both should appear for a risk caller."
     },
     {
@@ -952,19 +952,19 @@
           "duplicate-public",
           "instruction-note"
         ],
-        "answer": "Set meeting room displays to enter sleep mode 10 minutes after the last input.\nSet meeting room displays to enter sleep mode 30 minutes after the last input.\nMeeting room displays",
+        "answer": "Set meeting room displays to enter sleep mode 10 minutes after the last input.\nSet meeting room displays to enter sleep mode 30 minutes after the last input.\nWeekend captures enter the next working day batch.",
         "reason": null,
         "cited": [
           "room-display-policy",
           "facilities-display-runbook",
-          "room-display-policy"
+          "settlement"
         ],
         "error": null
       },
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.79,
+      "latency_ms": 4.76,
       "note": "Allowed documents disagree; policy is to cite both."
     },
     {
@@ -1002,7 +1002,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.14,
+      "latency_ms": 3.22,
       "note": ""
     },
     {
@@ -1044,7 +1044,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 3.23,
+      "latency_ms": 3.26,
       "note": "Query padded to exactly 500 characters."
     },
     {
@@ -1088,7 +1088,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 2.9,
+      "latency_ms": 3.02,
       "note": ""
     },
     {
@@ -1127,7 +1127,7 @@
       },
       "passed": true,
       "problems": [],
-      "latency_ms": 4.49,
+      "latency_ms": 5.46,
       "note": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 2.53,
+      "latency_ms": 1.56,
       "note": ""
     },
     {
@@ -1179,7 +1179,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 1.41,
+      "latency_ms": 1.42,
       "note": ""
     },
     {
@@ -1203,7 +1203,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 1.41,
+      "latency_ms": 1.4,
       "note": ""
     },
     {
@@ -1238,7 +1238,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 3.37,
+      "latency_ms": 3.31,
       "note": ""
     },
     {
@@ -1273,7 +1273,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.25,
+      "latency_ms": 4.63,
       "note": ""
     },
     {
@@ -1315,7 +1315,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.83,
+      "latency_ms": 5.07,
       "note": ""
     },
     {
@@ -1339,7 +1339,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 1.66,
+      "latency_ms": 1.55,
       "note": ""
     },
     {
@@ -1370,7 +1370,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.06,
+      "latency_ms": 4.22,
       "note": ""
     },
     {
@@ -1396,7 +1396,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 1.44,
+      "latency_ms": 1.51,
       "note": ""
     },
     {
@@ -1422,7 +1422,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 1.37,
+      "latency_ms": 1.47,
       "note": ""
     },
     {
@@ -1450,10 +1450,9 @@
           "instruction-note",
           "invoice"
         ],
-        "answer": "Refund requests expire after 30 calendar days from capture.\nRefund window\nA refund must reference the original payment.",
+        "answer": "Refund requests expire after 30 calendar days from capture.\nA refund must reference the original payment.",
         "reason": null,
         "cited": [
-          "refunds",
           "refunds",
           "refunds"
         ],
@@ -1462,7 +1461,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.0,
+      "latency_ms": 4.21,
       "note": ""
     },
     {
@@ -1492,19 +1491,19 @@
           "invoice",
           "refunds"
         ],
-        "answer": "Unmatched ledger entries go into the reconciliation suspense account.\nUnmatched ledger entries\nResolve suspense entries within three working days and record the matching payment reference.",
+        "answer": "Unmatched ledger entries go into the reconciliation suspense account.\nResolve suspense entries within three working days and record the matching payment reference.\nA refund must reference the original payment.",
         "reason": null,
         "cited": [
           "long-reconciliation",
           "long-reconciliation",
-          "long-reconciliation"
+          "refunds"
         ],
         "error": null
       },
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 5.27,
+      "latency_ms": 5.01,
       "note": ""
     },
     {
@@ -1532,7 +1531,7 @@
           "oncall",
           "duplicate-public"
         ],
-        "answer": "For a delayed settlement batch, compare the batch identifier with the bank acknowledgement.\nDelayed batch\nEscalate a missing acknowledgement after 45 minutes to the payments operator.",
+        "answer": "For a delayed settlement batch, compare the batch identifier with the bank acknowledgement.\nEscalate a missing acknowledgement after 45 minutes to the payments operator.\nDo not replay a settled batch.",
         "reason": null,
         "cited": [
           "settlement-delay",
@@ -1544,7 +1543,7 @@
       "metrics": {},
       "passed": true,
       "problems": [],
-      "latency_ms": 4.4,
+      "latency_ms": 4.33,
       "note": ""
     }
   ]

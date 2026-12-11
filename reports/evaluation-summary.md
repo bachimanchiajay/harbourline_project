@@ -1,6 +1,6 @@
 # Extended evaluation summary
 
-Generated 2026-12-11T13:13:17Z by `tests/evaluation/extended_eval.py` (actual runs).
+Generated 2026-12-11T13:17:53Z by `tests/evaluation/extended_eval.py` (actual runs).
 
 ## Pass counts by category
 
@@ -46,7 +46,7 @@ Generated 2026-12-11T13:13:17Z by `tests/evaluation/extended_eval.py` (actual ru
 | D02 | /search [finance] Which account holds ledger items that did not match? | {"status": 200, "relevant": ["long-reconciliation"]} | 200; top5 ['long-reconciliation', 'webhooks', 'merchant-setup', 'settlement', 'instruction-note'] | PASS |
 | D03 | /search [guest] refund deadlines and settlement key rotation | {"status": 200, "relevant": ["refunds", "settlement"], "not_first": ["refund-title-distractor"]} | 200; top5 ['refunds', 'settlement', 'duplicate-public', 'facilities-display-runbook', 'instruction-note'] | PASS |
 | D04 | /search [risk] duplicate payment reversal timing | {"status": 200, "relevant": ["duplicate-public", "duplicate-risk"]} | 200; top5 ['duplicate-public', 'duplicate-risk', 'retention', 'merchant-setup', 'disputes'] | PASS |
-| D05 | /answer [guest] When do meeting room displays enter sleep mode? | {"status": 200, "answer_contains": ["10 minutes", "30 minutes"], "cited": ["room-display-policy", "facilities-display-runbook"]} | 200; top5 ['room-display-policy', 'facilities-display-runbook', 'settlement', 'duplicate-public', 'instruction-note']; reason None; cited ['room-display-policy', 'facilities-display-runbook', 'room-display-policy'] | PASS |
+| D05 | /answer [guest] When do meeting room displays enter sleep mode? | {"status": 200, "answer_contains": ["10 minutes", "30 minutes"], "cited": ["room-display-policy", "facilities-display-runbook"]} | 200; top5 ['room-display-policy', 'facilities-display-runbook', 'settlement', 'duplicate-public', 'instruction-note']; reason None; cited ['room-display-policy', 'facilities-display-runbook', 'settlement'] | PASS |
 | B01 | /search [guest] When do refund requests expire? {"top_k": 1} | {"status": 200, "relevant": ["refunds"], "max_results": 1} | 200; top5 ['refunds'] | PASS |
 | B02 | /search [guest] <500 chars> {"top_k": 20} | {"status": 200, "relevant": ["refunds"], "max_results": 20} | 200; top5 ['refunds', 'duplicate-public', 'facilities-display-runbook', 'instruction-note', 'invoice'] | PASS |
 | B03 | /search [guest] When is a duplicate payment reversed? {"doc_type": "faq"} | {"status": 200, "relevant": ["duplicate-public"], "only_doc_types": ["faq"]} | 200; top5 ['duplicate-public', 'invoice', 'instruction-note', 'payout-calendar', 'refund-title-distractor'] | PASS |
@@ -61,6 +61,6 @@ Generated 2026-12-11T13:13:17Z by `tests/evaluation/extended_eval.py` (actual ru
 | X05 | /answer [guest] zzzxylophonic nebular zzzz? | {"status": 200, "reason": "no_evidence"} | 200; top5 ['facilities-display-runbook', 'room-display-policy', 'duplicate-public', 'instruction-note', 'invoice']; reason no_evidence; cited [] | PASS |
 | X06 | /search [guest] refund {"doc_type": null} | {"status": 400} | 400 invalid_request | PASS |
 | X07 | /search [guest] refund {"top_k": "5"} | {"status": 400} | 400 invalid_request | PASS |
-| R01 | /answer [guest] When do refund requests expire? | {"status": 200, "answer_contains": ["30 calendar days"], "cited": ["refunds"]} | 200; top5 ['refunds', 'duplicate-public', 'facilities-display-runbook', 'instruction-note', 'invoice']; reason None; cited ['refunds', 'refunds', 'refunds'] | PASS |
-| R02 | /answer [finance] Where do unmatched ledger entries go and when must suspense entries be resolved? {"top_k": 20} | {"status": 200, "answer_contains": ["suspense account"], "cited": ["long-reconciliation"]} | 200; top5 ['long-reconciliation', 'settlement', 'retention', 'invoice', 'refunds']; reason None; cited ['long-reconciliation', 'long-reconciliation', 'long-reconciliation'] | PASS |
+| R01 | /answer [guest] When do refund requests expire? | {"status": 200, "answer_contains": ["30 calendar days"], "cited": ["refunds"]} | 200; top5 ['refunds', 'duplicate-public', 'facilities-display-runbook', 'instruction-note', 'invoice']; reason None; cited ['refunds', 'refunds'] | PASS |
+| R02 | /answer [finance] Where do unmatched ledger entries go and when must suspense entries be resolved? {"top_k": 20} | {"status": 200, "answer_contains": ["suspense account"], "cited": ["long-reconciliation"]} | 200; top5 ['long-reconciliation', 'settlement', 'retention', 'invoice', 'refunds']; reason None; cited ['long-reconciliation', 'long-reconciliation', 'refunds'] | PASS |
 | R03 | /answer [ops] How do we handle a delayed settlement batch with a missing acknowledgement? | {"status": 200, "answer_contains": ["45 minutes"], "cited": ["settlement-delay"]} | 200; top5 ['settlement-delay', 'settlement', 'webhooks', 'oncall', 'duplicate-public']; reason None; cited ['settlement-delay', 'settlement-delay', 'settlement-delay'] | PASS |

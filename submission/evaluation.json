@@ -102,7 +102,7 @@
         ],
         "useful_passage": "seven calendar days",
         "useful_passage_observed": true,
-        "seconds": 0.012
+        "seconds": 0.011
       },
       {
         "id": "v05",
@@ -124,7 +124,7 @@
         ],
         "useful_passage": "20 minute",
         "useful_passage_observed": true,
-        "seconds": 0.012
+        "seconds": 0.011
       },
       {
         "id": "v06",
@@ -146,7 +146,7 @@
         ],
         "useful_passage": "suspense account",
         "useful_passage_observed": true,
-        "seconds": 0.012
+        "seconds": 0.011
       },
       {
         "id": "v07",
@@ -225,7 +225,7 @@
       "answer_present": true,
       "reason": null,
       "citation_mapping_observed": true,
-      "citation_count": 3,
+      "citation_count": 2,
       "useful_passage": "30 calendar days",
       "passed": true
     },
@@ -262,308 +262,308 @@
       "restricted_context_matches": {},
       "request_log": [
         {
-          "arrival_time": 1.5031928330427036,
+          "arrival_time": 1.4280565000372007,
           "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.5045550829963759,
+          "response_time": 1.4292581250192598,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 1.508685041044373,
+          "arrival_time": 1.4332579590263776,
           "key": "4601dcb55d5d83102101a9d013ffed84c940312ee1a7d525177c4a93409998b4",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.5102127910358831,
+          "response_time": 1.4348062089993618,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 1.5136597910313867,
+          "arrival_time": 1.4385233750217594,
           "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 1.514642708003521,
+          "response_time": 1.439548292022664,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.2048876250046305,
+          "arrival_time": 3.1430537090054713,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.205029208038468,
+          "response_time": 3.143181874998845,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.219757291022688,
+          "arrival_time": 3.157870459021069,
           "key": "d1c87d93e34ad3d1aebe8009089247d124197e27e92b65302c1484e2b9760cf3",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.2198842500220053,
+          "response_time": 3.1580224170465954,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.232782375009265,
+          "arrival_time": 3.1708875840413384,
           "key": "fa9dfd34868e7043d382b2de56d48c78387848837af00bb708551ccc729052fa",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.232901916024275,
+          "response_time": 3.171003625029698,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.246149000013247,
+          "arrival_time": 3.1835207090480253,
           "key": "9aa732167cddb706db2c021a39e21b1bf748ea77bf703ff4abace4ddf3ff4165",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.246280374994967,
+          "response_time": 3.1836354170227423,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.2605204160208814,
+          "arrival_time": 3.1958438340225257,
           "key": "1aaff7648bd54c6bf001cf02d0ce97e2bc549ffa6a357d7ecd732b28c67733e0",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.2606507500167936,
+          "response_time": 3.1959607920143753,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.2739590000128374,
+          "arrival_time": 3.2082760000484996,
           "key": "b32d2ba762f437ff6e619b085c21a743947de773256b697c94cfbc4122bf864f",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.27409445802914,
+          "response_time": 3.2083918750286102,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.287331625004299,
+          "arrival_time": 3.2212266670539975,
           "key": "06f2b69fc1c288d98d2c132b557542312cb2a3c6f87a2451f3bcba2efda01ab0",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.2874816250405274,
+          "response_time": 3.2213474590098485,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.300013000029139,
+          "arrival_time": 3.2335737500106916,
           "key": "2ad2ca56884cec2e57b75840f4fc6e99c602ab6c1550c450effde2df2d35226d",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.3001373750157654,
+          "response_time": 3.233691875007935,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.314268207992427,
+          "arrival_time": 3.2474327090312727,
           "key": "9390af8fc49f728aeb8b14c4a91c82a759b0d5262378a0d061c5ca63b6c202ee",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.314386915997602,
+          "response_time": 3.2475572090479545,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.3273402500199154,
+          "arrival_time": 3.2599382090265863,
           "key": "9390af8fc49f728aeb8b14c4a91c82a759b0d5262378a0d061c5ca63b6c202ee",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.3274557500262745,
+          "response_time": 3.2600575840333477,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.3290033750236034,
-          "key": "f18f0a81c491cfb83aa3eec786ab6d290597e2c0b5100654fa8446e13b8cbe00",
+          "arrival_time": 3.261592084018048,
+          "key": "e4c2da150567f8b6c85eeeeaec30f650fe0e17c72aa3844d0ceee89acd68b911",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 3.329272208036855,
+          "response_time": 3.261847125017084,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.346922833006829,
+          "arrival_time": 3.2790030839969404,
           "key": "9390af8fc49f728aeb8b14c4a91c82a759b0d5262378a0d061c5ca63b6c202ee",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.3470357499900274,
+          "response_time": 3.2791204590466805,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.3628142080269754,
+          "arrival_time": 3.2945855840225704,
           "key": "a02bb631234c3aa57820553eb147ba54b533b94731701222f535e06ed0e18322",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.362928082991857,
+          "response_time": 3.29471570905298,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.3755819580401294,
+          "arrival_time": 3.308129834011197,
           "key": "a02bb631234c3aa57820553eb147ba54b533b94731701222f535e06ed0e18322",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.3756917500286363,
+          "response_time": 3.308254667033907,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.37726899998961,
-          "key": "0f710044993bd0fca487a89da59b23acc61e73d02da5be61a43ce833b2d1fcaf",
+          "arrival_time": 3.3099220000440255,
+          "key": "419bb6d68bb3440a1de3c8f5d689bf2471486ba0b0ff6ffec4fb6316ac9916fd",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 3.3774691250291653,
+          "response_time": 3.3101191250025295,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.391417833045125,
+          "arrival_time": 3.324114584014751,
           "key": "a02bb631234c3aa57820553eb147ba54b533b94731701222f535e06ed0e18322",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.391527666011825,
+          "response_time": 3.324224917043466,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.404304708004929,
+          "arrival_time": 3.3368705000029877,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.404423083004076,
+          "response_time": 3.3369851669995114,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.4058890000451356,
-          "key": "222d1fca7ea0f148994bdb6060de52abc681a5b26307e99aa9348fd20c9772c2",
+          "arrival_time": 3.3385033340309747,
+          "key": "aee57e2bc8dd281ae49f389a613bad0115435119433dec99ec381df2a6e890f5",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 3.40601004101336,
+          "response_time": 3.3386320840218104,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.4180662910221145,
+          "arrival_time": 3.3506391670089215,
           "key": "35fc56cfaa2f479aba83d3445259f8c45d8a7a93d8b59202206382ae64bc4e73",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.4181834160117432,
+          "response_time": 3.3507562919985503,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.4197355000069365,
-          "key": "7af786dfbed468666db8e304c08d125afb5638546e77230535949d798b6cadf4",
+          "arrival_time": 3.3523003340233117,
+          "key": "40595412063a043f138b9ab82e000cb766ed45a13c4a5046c452fb4a09b51af8",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 3.4198831660323776,
+          "response_time": 3.352423334028572,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.432112540991511,
+          "arrival_time": 3.364410834037699,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.4322221660404466,
+          "response_time": 3.3645372500177473,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 3.4454372079926543,
+          "arrival_time": 3.3778816670528613,
           "key": "d1c87d93e34ad3d1aebe8009089247d124197e27e92b65302c1484e2b9760cf3",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 3.4455691250041127,
+          "response_time": 3.378006417013239,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 5.085758916044142,
+          "arrival_time": 5.035038041998632,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 5.085894333024044,
+          "response_time": 5.035192375013139,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 5.0994770000106655,
+          "arrival_time": 5.048997625010088,
           "key": "d1c87d93e34ad3d1aebe8009089247d124197e27e92b65302c1484e2b9760cf3",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 5.099610000033863,
+          "response_time": 5.049128375016153,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 6.518725208006799,
+          "arrival_time": 6.590689042001031,
           "key": "f08247b6bf8255791e9991f473b35a96738334016e11288436deca4ff0797404",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 6.519865750044119,
+          "response_time": 6.5919760840479285,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 6.523799457994755,
+          "arrival_time": 6.595890625030734,
           "key": "4601dcb55d5d83102101a9d013ffed84c940312ee1a7d525177c4a93409998b4",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 6.52531145804096,
+          "response_time": 6.597429625049699,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 6.528740250039846,
+          "arrival_time": 6.600930625048932,
           "key": "eb20c651521c46698797dbda6756507a15a1d578291cc4db1881fc1d4afce9cd",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 6.529716333025135,
+          "response_time": 6.601935625018086,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 8.095850541023538,
+          "arrival_time": 8.141321084054653,
           "key": "ab961ede054e150f30bae3a1232098e6bcc2c8de8bbbb00f4053bde6c691b0e5",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 8.095988041022792,
+          "response_time": 8.141461584018543,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 8.109954499988817,
+          "arrival_time": 8.154778500029352,
           "key": "d1c87d93e34ad3d1aebe8009089247d124197e27e92b65302c1484e2b9760cf3",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 8.110089124995284,
+          "response_time": 8.154918000043835,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 8.123799416003749,
+          "arrival_time": 8.169085959030781,
           "key": "d79544fd0f339c10dc9b099336d4c6ba10e99bed5a545df732ba4fcb363d91c0",
           "status": 200,
           "route": "/v1/embeddings",
-          "response_time": 8.123921749996953,
+          "response_time": 8.169216125039384,
           "retry_after": null,
           "context_matches": []
         },
         {
-          "arrival_time": 8.125490708043799,
-          "key": "5aef6f48bbd8194bd6a54c12984ea27b701f54cbb510a62f47e355dfce65c37a",
+          "arrival_time": 8.17072829202516,
+          "key": "a08c3dc5e0e8e9492ecf1f3cd8b20e388324bfe320e8a447384e9c2ebce6ad0c",
           "status": 200,
           "route": "/v1/chat/completions",
-          "response_time": 8.125631625007372,
+          "response_time": 8.170850625028834,
           "retry_after": null,
           "context_matches": []
         }
@@ -950,7 +950,7 @@
     "bytes_captured": 10446,
     "human_confirmation_required": true
   },
-  "seconds": 8.475,
+  "seconds": 8.521,
   "transport": {
     "requests": 34,
     "responses_401": 0,

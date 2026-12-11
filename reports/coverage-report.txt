@@ -4,7 +4,7 @@
 Name                                     Stmts   Miss  Cover   Missing
 ----------------------------------------------------------------------
 src/harbourline_search/__init__.py           0      0   100%
-src/harbourline_search/answer.py            98      2    98%   59-60
+src/harbourline_search/answer.py           104      2    98%   59-60
 src/harbourline_search/app.py              104      3    97%   79-81
 src/harbourline_search/chunking.py          42      0   100%
 src/harbourline_search/cli.py               39     39     0%   1-55
@@ -20,4 +20,4 @@ src/harbourline_search/store.py             58      4    93%   78-79, 89-90
 src/harbourline_search/text.py              58      0   100%
 src/harbourline_search/tooling.py           26     26     0%   1-41
 ----------------------------------------------------------------------
-TOTAL                                      924    153    83%
+TOTAL                                      930    153    84%
