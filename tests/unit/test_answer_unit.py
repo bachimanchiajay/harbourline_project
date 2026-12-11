@@ -43,8 +43,26 @@ def test_context_fits_budget_with_many_long_unicode_passages() -> None:
     assert sources
     assert context_length(question, sources) <= CONTEXT_CHARS
     assert [source.source_id for source in sources] == [f"s{n}" for n in range(1, len(sources) + 1)]
-    # Every text sent is a prefix of its chunk, so quotes still map to real chunk text.
-    assert all(source.hit.chunk.text.startswith(source.text) for source in sources)
+    # Every text sent is a slice of its chunk, so quotes still map to real chunk text.
+    assert all(source.text in source.hit.chunk.text for source in sources)
+
+
+def test_heading_lines_are_not_offered_as_evidence() -> None:
+    heading = IndexedChunk(
+        doc_id="refunds",
+        revision=1,
+        title="Refunds",
+        doc_type="policy",
+        groups=frozenset({"public"}),
+        chunk_id="c1",
+        ordinal=1,
+        section="Refund window",
+        text="Refund window\nRefund requests expire after 30 calendar days.",
+        vector=(1.0,),
+    )
+    only_heading = IndexedChunk(**{**heading.__dict__, "chunk_id": "c2", "text": "Refund window"})
+    sources = select_sources("refund window", [Hit(heading, 0.5), Hit(only_heading, 0.4)])
+    assert [source.text for source in sources] == ["Refund requests expire after 30 calendar days."]
 
 
 def test_non_positive_scores_are_not_sent_as_evidence() -> None:

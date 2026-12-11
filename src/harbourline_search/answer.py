@@ -60,26 +60,38 @@ def _shorten(text: str, length: int) -> str:
     return cut[:position] if position >= MIN_TRUNCATED_SOURCE else cut
 
 
+def evidence_text(hit: Hit) -> str:
+    """Chunk text without its leading heading line, so headings are not quoted as answers.
+
+    The result is a suffix of the chunk text, so validated quotes still occur in the chunk.
+    """
+    text, section = hit.chunk.text, hit.chunk.section
+    if section and text.startswith(section + "\n"):
+        return text[len(section) + 1 :]
+    return "" if text == section else text
+
+
 def select_sources(question: str, hits: list[Hit], system: str = SYSTEM_PROMPT) -> list[Source]:
     """Pick ranked, positively scored hits that fit the 6,000-character context budget."""
     chosen: list[Source] = []
     for hit in hits:
-        if hit.score <= 0:
+        text = evidence_text(hit)
+        if hit.score <= 0 or not text.strip():
             continue
         source_id = f"s{len(chosen) + 1}"
         pairs = [(source.source_id, source.text) for source in chosen]
-        if _fits(system, question, [*pairs, (source_id, hit.chunk.text)]):
-            chosen.append(Source(source_id, hit, hit.chunk.text))
+        if _fits(system, question, [*pairs, (source_id, text)]):
+            chosen.append(Source(source_id, hit, text))
             continue
-        low, high = 0, len(hit.chunk.text)
+        low, high = 0, len(text)
         while low < high:
             middle = (low + high + 1) // 2
-            if _fits(system, question, [*pairs, (source_id, hit.chunk.text[:middle])]):
+            if _fits(system, question, [*pairs, (source_id, text[:middle])]):
                 low = middle
             else:
                 high = middle - 1
         if low >= MIN_TRUNCATED_SOURCE:
-            chosen.append(Source(source_id, hit, _shorten(hit.chunk.text, low)))
+            chosen.append(Source(source_id, hit, _shorten(text, low)))
         break
     return chosen
 
