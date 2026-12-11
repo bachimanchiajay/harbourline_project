@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.store/
+.evaluation-tmp/
+*.zip
+certs/
+.DS_Store
+*.log
+.env
+build/
+dist/
+*.egg-info/
+!submission/ai-session-history/**/*.log
+!submission/ai-session-history/**/*.zip
