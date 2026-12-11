@@ -17,7 +17,11 @@ def serve() -> int:
         return 2
     configure_logging()
     uvicorn.run(
-        create_app(), host="127.0.0.1", port=settings.port, access_log=False, log_config=None
+        create_app(settings),
+        host="127.0.0.1",
+        port=settings.port,
+        access_log=False,
+        log_config=None,
     )
     return 0
 
