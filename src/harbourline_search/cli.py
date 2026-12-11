@@ -4,6 +4,7 @@ import sys
 import uvicorn
 
 from .app import create_app
+from .ingest import run_ingest
 from .logging import configure_logging
 from .settings import SettingsError, load_settings
 
@@ -24,14 +25,14 @@ def serve() -> int:
 def ingest() -> int:
     parser = argparse.ArgumentParser(prog="ingest")
     parser.add_argument("round", choices=("round1",), help="The supplied snapshot: round1.")
-    parser.parse_args()
+    arguments = parser.parse_args()
     try:
-        load_settings()
+        settings = load_settings()
     except SettingsError as error:
         print(str(error), file=sys.stderr)
         return 2
-    print("not implemented")
-    return 3
+    configure_logging()
+    return run_ingest(settings, arguments.round)
 
 
 def main() -> int:
