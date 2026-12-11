@@ -1,0 +1,23 @@
+# coverage.py 7.18.0 run from a throwaway venv outside the repo (not a project dependency).
+# Command: coverage run --source=src/harbourline_search -m pytest -q ; coverage report -m
+# Note: cli.py runs only in subprocesses (exit-code tests, evaluator) and tooling.py is the supplied dev wrapper; neither is measured in-process.
+Name                                     Stmts   Miss  Cover   Missing
+----------------------------------------------------------------------
+src/harbourline_search/__init__.py           0      0   100%
+src/harbourline_search/answer.py            98      2    98%   59-60
+src/harbourline_search/app.py              104      3    97%   79-81
+src/harbourline_search/chunking.py          42      0   100%
+src/harbourline_search/cli.py               39     39     0%   1-55
+src/harbourline_search/identities.py        42      3    93%   42, 44, 49
+src/harbourline_search/ingest.py            98     11    89%   66-67, 141-144, 161, 165-168
+src/harbourline_search/logging.py           26     26     0%   1-35
+src/harbourline_search/manifest.py          40      9    78%   35, 37, 44, 46, 49-50, 54, 56, 59
+src/harbourline_search/model_client.py     140     11    92%   69, 80, 96, 191, 202-203, 217-220, 225
+src/harbourline_search/models.py            39      2    95%   58, 88
+src/harbourline_search/search.py            50      1    98%   61
+src/harbourline_search/settings.py          64     16    75%   59-63, 69, 77, 79, 87, 93-94, 100-104
+src/harbourline_search/store.py             58      4    93%   78-79, 89-90
+src/harbourline_search/text.py              58      0   100%
+src/harbourline_search/tooling.py           26     26     0%   1-41
+----------------------------------------------------------------------
+TOTAL                                      924    153    83%

@@ -1,0 +1,80 @@
+# Command: PYTHONPATH=src:. python tests/performance/benchmark.py --requests 300 --concurrency 8
+# Date: 2026-12-11T13:11:19Z. All values below were measured in this run; none are estimates.
+# Each run cycles the 4 non-access questions from questions.json with their tokens, top_k 5, after a 20-request warm-up.
+{
+  "measured": true,
+  "environment": {
+    "python": "3.14.10",
+    "platform": "Darwin arm64",
+    "cpu_count": 8,
+    "note": "Client, service and simulator on the same machine over loopback."
+  },
+  "ingest": {
+    "seconds_wall_incl_interpreter_start": 1.45,
+    "documents": 22,
+    "chunks": 44
+  },
+  "startup_seconds_to_health_200": 1.466,
+  "service_rss_mb": {
+    "after_startup": 88.3,
+    "after_load": 89.1
+  },
+  "runs": [
+    {
+      "endpoint": "/search",
+      "requests": 300,
+      "concurrency": 1,
+      "statuses": {
+        "200": 300
+      },
+      "mean_ms": 3.26,
+      "p50_ms": 3.16,
+      "p95_ms": 3.93,
+      "p99_ms": 4.84,
+      "max_ms": 5.46,
+      "throughput_rps": 306.2
+    },
+    {
+      "endpoint": "/search",
+      "requests": 300,
+      "concurrency": 8,
+      "statuses": {
+        "200": 300
+      },
+      "mean_ms": 17.33,
+      "p50_ms": 17.1,
+      "p95_ms": 21.91,
+      "p99_ms": 23.79,
+      "max_ms": 24.45,
+      "throughput_rps": 456.7
+    },
+    {
+      "endpoint": "/answer",
+      "requests": 300,
+      "concurrency": 1,
+      "statuses": {
+        "200": 300
+      },
+      "mean_ms": 4.32,
+      "p50_ms": 4.21,
+      "p95_ms": 4.91,
+      "p99_ms": 5.99,
+      "max_ms": 6.33,
+      "throughput_rps": 231.2
+    },
+    {
+      "endpoint": "/answer",
+      "requests": 300,
+      "concurrency": 8,
+      "statuses": {
+        "200": 300
+      },
+      "mean_ms": 22.81,
+      "p50_ms": 22.9,
+      "p95_ms": 26.97,
+      "p99_ms": 30.37,
+      "max_ms": 32.19,
+      "throughput_rps": 348.0
+    }
+  ]
+}
