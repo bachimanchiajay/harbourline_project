@@ -73,6 +73,8 @@ excludes deployment and Docker is not installed. See `docs/DEPLOYMENT_GUIDE.md`.
 | `67e496f` | eval: regenerate evaluator outputs, reports and benchmark after heading fix |
 | `5f053e8` | docs: API reference, run guide with live verification, security review |
 | `35b8f7c` | docs: decision note and draft submission decisions |
+| `725e3fb` | docs: final report and quality gate |
+| (next) | docs: add PROMPT.md, finalise decisions note, remove personal names |
 
 Nothing has been pushed to any remote.
 
@@ -91,7 +93,8 @@ Nothing has been pushed to any remote.
 | Coverage generated | ✓ | 84 % |
 | Performance recorded | ✓ | `reports/performance-results.txt` |
 | Docker image built / container verified | ✗ | Out of contract scope; Docker not installed |
-| Documentation and decision note | ✓ | `docs/`, `submission/decisions.md` (draft for the candidate to finalise) |
+| Documentation and decision note | ✓ | `docs/`, `submission/decisions.md` |
+| Prompts used recorded | ✓ | `PROMPT.md` (repository root) |
 | No secrets committed | ✓ | Only public fixture tokens/keys; tracked files scanned for local usernames/emails |
 | AI conversation export included | ✗ **Outstanding** | Must be exported by the candidate at the end of the session (`/export submission/ai-session-history/session-01.txt`); exporting mid-session would omit the final turns |
 | No uncommitted changes | ✓ | `git status` clean at commit |

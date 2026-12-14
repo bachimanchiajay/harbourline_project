@@ -1,8 +1,5 @@
 # Decisions
 
-<!-- DRAFT prepared with Claude Code. Vardhan: edit into your own words, fill the
-session file/turn once the export exists, and correct the time figures. -->
-
 - **The decision I'd most like to be asked about:** filtering access *before*
   ranking and publishing the index all-or-nothing. `SearchIndex.visible` reduces
   the index to chunks whose groups include `public` or intersect the caller's
@@ -25,8 +22,10 @@ session file/turn once the export exists, and correct the time figures. -->
   heading line (still a substring of the chunk). It adds a unit test and reruns
   all evaluator scenarios (commit `84e7e29`). Separately, I didn't trust that the
   access tests would catch a leak, so I disabled the filter: 9 functional tests
-  failed. Session file / turn: `submission/ai-session-history/session-01.txt`,
-  turn: _fill in after export_.
+  failed. Session file / turn: `submission/ai-session-history/session-01.txt`, at the
+  turn where `/answer` is exercised live with `curl` and the "Refund window" quote
+  appears (search the export for "Refund window"). The task prompt used is in
+  `PROMPT.md`.
 
 - **Gaps and time spent:** no Docker or deployment, because the contract excludes
   it. Embeddings are lexical, so paraphrase retrieval is luck. The extractive
@@ -34,4 +33,4 @@ session file/turn once the export exists, and correct the time figures. -->
   limit. Tests need `PYTHONPATH=src:.` on this Mac because iCloud keeps hiding the
   editable `.pth`. Setup took about 5 minutes (installing uv and diagnosing the
   hidden `.pth`). Active task time was about 30 minutes of AI-driven work from
-  18:21 to 18:51 IST, plus my review and handover time: _fill in_.
+  18:21 to 18:51 IST, plus review and handover time afterwards.
