@@ -74,7 +74,7 @@ excludes deployment and Docker is not installed. See `docs/DEPLOYMENT_GUIDE.md`.
 | `5f053e8` | docs: API reference, run guide with live verification, security review |
 | `35b8f7c` | docs: decision note and draft submission decisions |
 | `725e3fb` | docs: final report and quality gate |
-| (next) | docs: add PROMPT.md, finalise decisions note, remove personal names |
+| `0cde780` | docs: add PROMPT.md, finalise decisions note, remove personal names |
 
 Nothing has been pushed to any remote.
 
