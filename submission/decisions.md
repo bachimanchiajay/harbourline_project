@@ -20,7 +20,7 @@
   but useless as an answer. Tests only checked that quotes were exact and mapped
   to results, not that they were sentences. The fix sends chunk text without its
   heading line (still a substring of the chunk). It adds a unit test and reruns
-  all evaluator scenarios (commit `84e7e29`). Separately, I didn't trust that the
+  all evaluator scenarios (commit `492cb34`). Separately, I didn't trust that the
   access tests would catch a leak, so I disabled the filter: 9 functional tests
   failed. Session file / turn: `submission/ai-session-history/session-01.txt`, at the
   turn where `/answer` is exercised live with `curl` and the "Refund window" quote

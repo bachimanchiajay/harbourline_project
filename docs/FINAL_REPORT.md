@@ -62,19 +62,19 @@ excludes deployment and Docker is not installed. See `docs/DEPLOYMENT_GUIDE.md`.
 
 | SHA | Description |
 | --- | --- |
-| `1e9fb07` | Untouched starter |
-| `2eae9e7` | docs: discovery, design, plan and baseline |
-| `490b2ea` | feat: ingestion with validated embeddings and atomic index publish |
-| `3ebf37c` | feat: access-controlled search and quote-backed answers |
-| `00ed187` | test: unit, integration and functional coverage of contract boundaries |
-| `76ed596` | test: safe-500 and empty-store cases, benchmark, test/coverage/perf reports |
-| `205816a` | eval: supplied evaluator outputs for all scenarios and extended scenario evaluation |
-| `84e7e29` | fix: do not offer heading lines to the answer model as evidence |
-| `67e496f` | eval: regenerate evaluator outputs, reports and benchmark after heading fix |
-| `5f053e8` | docs: API reference, run guide with live verification, security review |
-| `35b8f7c` | docs: decision note and draft submission decisions |
-| `725e3fb` | docs: final report and quality gate |
-| `0cde780` | docs: add PROMPT.md, finalise decisions note, remove personal names |
+| `8cb5168` | Untouched starter |
+| `16c4ab9` | docs: discovery, design, plan and baseline |
+| `3d89791` | feat: ingestion with validated embeddings and atomic index publish |
+| `76ea694` | feat: access-controlled search and quote-backed answers |
+| `5d31f35` | test: unit, integration and functional coverage of contract boundaries |
+| `0358d15` | test: safe-500 and empty-store cases, benchmark, test/coverage/perf reports |
+| `0211b51` | eval: supplied evaluator outputs for all scenarios and extended scenario evaluation |
+| `492cb34` | fix: do not offer heading lines to the answer model as evidence |
+| `a990417` | eval: regenerate evaluator outputs, reports and benchmark after heading fix |
+| `5c98790` | docs: API reference, run guide with live verification, security review |
+| `78b3cf5` | docs: decision note and draft submission decisions |
+| `452d75e` | docs: final report and quality gate |
+| `c5a1ab1` | docs: add PROMPT.md, finalise decisions note, remove personal names |
 
 Nothing has been pushed to any remote.
 
@@ -82,9 +82,9 @@ Nothing has been pushed to any remote.
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| Original starter committed first | ✓ | `1e9fb07`; zip SHA-256 verified, tree identical to fresh unzip |
+| Original starter committed first | ✓ | `8cb5168`; zip SHA-256 verified, tree identical to fresh unzip |
 | Commit history preserved, no squash | ✓ | `git log` |
-| Supplied lock/metadata/inputs unchanged | ✓ | `git diff 1e9fb07 -- uv.lock pyproject.toml data identities.json questions.json sim evaluation` is empty |
+| Supplied lock/metadata/inputs unchanged | ✓ | `git diff 8cb5168 -- uv.lock pyproject.toml data identities.json questions.json sim evaluation` is empty |
 | CONTRACT requirements implemented | ✓ | Evaluator all scenarios pass; tests |
 | App starts; endpoints work | ✓ | Live run in deployment guide |
 | Swagger | n/a | Disabled by the starter; kept disabled (404) |
